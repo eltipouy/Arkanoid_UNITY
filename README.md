@@ -32,7 +32,7 @@ Por otro lado se agrego una carepta con los assets del juego
 
 Si necesitas la carpeta completa del proyecto de Unity, puedes descargarla desde itch.io.
 
-**[Descargar el proyecto completo en itch.io](PEGAR_AQUÍ_EL_ENLACE_DE_ITCH_IO)**
+Descargar el proyecto completo en itch.io https://sebasferreira.itch.io/arkanoid-unity2d
 
 ## 🎓 Uso educativo
 
